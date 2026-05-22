@@ -1,0 +1,33 @@
+# Python
+venv/
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+
+# Local configuration and generated data
+.env
+**/.env
+*.db
+*.sqlite
+logs/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large local installers and archives
+*.exe
+*.msi
+*.zip
+*.7z
